@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PrimeNest Realty</title>
+
+<style>
+    body {
+        background-color: #f2f4f7;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 40px;
+    }
+
+    h1 {
+        color: #123456;
+        font-size: 40px;
+    }
+
+    h2 {
+        color: #d49b35;
+    }
+
+    p {
+        color: #555555;
+        font-size: 18px;
+    }
+
+.property-card {
+    background-color: white;
+    width: 350px;
+    margin: 30px auto;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.property-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.property-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.property-card h3 {
+    color: #123456;
+}
+
+.property-card button {
+    background-color: #123456;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+@media (max-width: 600px) {
+    .property-card {
+        width: 90%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+#about {
+    background-color: white;
+    padding: 40px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+#contact {
+    background-color: #123456;
+    color: white;
+    padding: 40px;
+    margin-top: 40px;
+    border-radius: 10px;
+}
+
+#contact h2 {
+    color: #d49b35;
+}
+
+#contact p {
+    color: white;
+}
+
+#contact button {
+    background-color: #d49b35;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.whatsapp-button {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}s
+#enquiry {
+    background-color: white;
+    padding: 40px;
+    margin-top: 40px;
+    border-radius: 10px;
+}
+
+#enquiry input,
+#enquiry select,
+#enquiry textarea {
+    width: 80%;
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#enquiry textarea {
+    height: 100px;
+}
+
+#enquiry button {
+    background-color: #123456;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+</style>
+
+
+#about h2 {
+    color: #123456;
+}
+
+#about p {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+nav {
+    background-color: #123456;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 16px;
+}
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+
+<script>
+    emailjs.init({
+        publicKey: "vQDjXfOniiVaZyH_x"
+    });
+</script>
+</head>
+
+<body id="home">
+
+<nav>
+    <h2>PrimeNest Realty</h2>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+
+    <h1>Welcome to PrimeNest Realty</h1>
+
+    <p>Find your dream home with us.</p>
+
+   <h2 id="properties">Available Properties</h2>
+<div class="property-container">
+<div class="property-card">
+
+    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800" alt="House 1">
+
+    <h3>Luxury 4-Bedroom Duplex</h3>
+    <p>Location: Abuja, Nigeria</p>
+    <h3>₦85,000,000</h3>
+    <button onclick="alert('Contact PrimeNest Realty for property details!')">
+    View Property
+</button>
+</div>
+
+
+<div class="property-card">
+
+    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="House 2">
+
+    <h3>Modern 3-Bedroom Apartment</h3>
+    <p>Location: Lagos, Nigeria</p>
+    <h3>₦45,000,000</h3>
+    <button onclick="alert('Contact PrimeNest Realty for property details!')">
+    View Property
+</button>
+</div>
+
+
+<div class="property-card">
+
+    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800" alt="House 3">
+
+    <h3>Luxury 5-Bedroom Mansion</h3>
+    <p>Location: Abuja, Nigeria</p>
+    <h3>₦150,000,000</h3>
+    <button onclick="alert('Contact PrimeNest Realty for property details!')">
+    View Property
+</button>
+</div>
+</div>
+<section id="about">
+    <h2>About PrimeNest Realty</h2>
+    <p>We help people find quality homes and properties
+    that match their lifestyle and budget.</p>
+</section>
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Ready to find your dream home? Get in touch with us.</p>
+
+    <p>Phone: +234 800 000 0000</p>
+    <p>Email: info@primenest.com</p>
+
+    <a href="https://wa.me/2348012345678"
+   target="_blank"
+   class="whatsapp-button">
+    Contact Us on WhatsApp
+</a>
+</section>
+<section id="enquiry">
+    <h2>Make a Property Enquiry</h2>
+    <p>Tell us what you're looking for.</p>
+
+    <form>
+        <input type="text" name="fullName" placeholder="Your Full Name" required>
+        <br><br>
+
+        <input type="email" name="email" placeholder="Your Email Address" required>
+        <br><br>
+
+        <select name="property" required>
+            <option>Select a Property</option>
+            <option>Luxury 4-Bedroom Duplex</option>
+            <option>Modern 3-Bedroom Apartment</option>
+            <option>Luxury 5-Bedroom Mansion</option>
+        </select>
+        <br><br>
+
+       <textarea name="message" placeholder="Your Message" required></textarea>
+        <br><br>
+
+        <button type="submit">Send Enquiry</button>
+    <form id="propertyForm">
+</section>
+
+    <p>Discover houses and apartments
+    that suit your lifestyle.</p>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    const form = document.querySelector("form");
+
+    if (!form) {
+        console.log("Enquiry form not found!");
+        return;
+    }
+
+    form.addEventListener("submit", async function(event) {
+        event.preventDefault();
+
+        const enquiryData = {
+            name: form.querySelector('[name="fullName"]').value,
+            email: form.querySelector('[name="email"]').value,
+            property: form.querySelector('[name="property"]').value,
+            message: form.querySelector('[name="message"]').value
+        };
+
+        try {
+            const response = await fetch("/enquiry", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(enquiryData)
+            });
+
+            const data = await response.json();
+
+            alert(data.message);
+
+            if (response.ok) {
+                form.reset();
+            }
+
+        } catch (error) {
+            console.error(error);
+            alert("Could not connect to the backend.");
+        }
+    });
+
+});
+</script>
+</body>
+</html>
